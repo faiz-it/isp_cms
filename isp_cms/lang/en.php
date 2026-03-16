@@ -1,0 +1,26 @@
+<?php
+return [
+    'dashboard' => 'Dashboard',
+    'tickets' => 'Tickets',
+    'assign_ticket' => 'Assign Ticket',
+    'create_ticket' => 'Create Ticket',
+    'update_ticket' => 'Update Ticket',
+    'logout' => 'Logout',
+    'status' => 'Status',
+    'priority' => 'Priority',
+    'customer' => 'Customer',
+    'agent' => 'Agent',
+    'action' => 'Action',
+    'resolved' => 'Resolved',
+    'in_progress' => 'In Progress',
+    'open' => 'Open',
+    'closed' => 'Closed',
+    'submit' => 'Submit',
+    'upload_users' => 'Upload Users',
+    'reports' => 'Reports',
+    'total_tickets' => 'Total Tickets',
+    'daily' => 'Daily',
+    'weekly' => 'Weekly',
+    'monthly' => 'Monthly',
+];
+?>
